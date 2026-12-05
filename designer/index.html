@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#1d1b19">
+  <title>Sofa Designer | Hi Tech Sofa</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="manifest" href="/designer/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/designer/designer.css">
+</head>
+<body data-tab="edit">
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.png" alt="Hi Tech Sofa" width="900" height="506"></a>
+    <div class="titles">
+      <h1 data-i18n="appTitle">Sofa Designer</h1>
+      <p data-i18n="appSub">Measured drawings for custom sofas</p>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="langBtn">हिंदी</button>
+      <button type="button" class="btn ghost" id="newBtn" data-i18n="newDesign">New</button>
+      <button type="button" class="btn ghost" id="projectsBtn" data-i18n="projects">Projects</button>
+      <button type="button" class="btn" id="saveBtn" data-i18n="save">Save</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel" id="form" aria-label="Design settings"></aside>
+
+    <section class="output" aria-label="Drawing">
+      <div class="summary" id="summary"></div>
+      <div class="checks" id="checks"></div>
+      <div class="toolbar">
+        <div class="zoom">
+          <button type="button" class="btn ghost icon" id="zoomOut" data-i18n-title="zoomOut">−</button>
+          <button type="button" class="btn ghost" id="zoomFit" data-i18n="fit">Fit</button>
+          <button type="button" class="btn ghost icon" id="zoomIn" data-i18n-title="zoomIn">+</button>
+        </div>
+        <div class="export">
+          <button type="button" class="btn ghost" id="printBtn" data-i18n="print">Print / PDF</button>
+          <button type="button" class="btn gold" id="shareBtn" data-i18n="shareImg">Share image</button>
+        </div>
+      </div>
+      <div class="sheet-wrap"><div id="sheet"></div></div>
+    </section>
+  </main>
+
+  <nav class="tabs" aria-label="Screens">
+    <button type="button" class="on" data-tab="edit"><span data-i18n="tabEdit">Design</span></button>
+    <button type="button" data-tab="drawing"><span data-i18n="tabDrawing">Drawing</span></button>
+  </nav>
+
+  <dialog id="projectsDlg">
+    <div class="dlg-head">
+      <h2 data-i18n="projects">Projects</h2>
+      <button type="button" class="btn ghost" data-close data-i18n="close">Close</button>
+    </div>
+    <div id="projectsBody"></div>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/designer/js/app.js"></script>
+</body>
+</html>

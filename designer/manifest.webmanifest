@@ -1,0 +1,12 @@
+{
+  "name": "Hi Tech Sofa Designer",
+  "short_name": "Sofa Designer",
+  "start_url": "/designer/",
+  "scope": "/designer/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#1d1b19",
+  "icons": [
+    { "src": "/logo.png", "sizes": "900x506", "type": "image/png" }
+  ]
+}
